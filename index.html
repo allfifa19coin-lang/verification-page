@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>QR Code Verification</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f3f3f5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:100%;
+    max-width:540px;
+    margin:70px auto;
+    padding:0 15px;
+}
+
+.top{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:22px;
+}
+
+.logo{
+    width:50px;
+    height:50px;
+    object-fit:contain;
+    display:block;
+}
+
+.top h2{
+    font-size:28px;
+    color:#222;
+    font-weight:700;
+}
+
+.card{
+    background:#fff;
+    border-radius:14px;
+    padding:35px;
+    box-shadow:0 2px 12px rgba(0,0,0,0.08);
+}
+
+.success{
+    width:fit-content;
+    margin:auto;
+    background:#1e9e51;
+    color:white;
+    padding:8px 22px;
+    border-radius:25px;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:28px;
+}
+
+.row{
+    display:flex;
+    margin-bottom:18px;
+    font-size:15px;
+    color:#444;
+}
+
+.left{
+    width:180px;
+    font-weight:600;
+}
+
+.dots{
+    width:25px;
+}
+
+.right{
+    flex:1;
+    text-align:left;
+}
+
+.footer{
+    text-align:center;
+    margin-top:22px;
+    color:#888;
+    font-size:13px;
+}
+
+@media(max-width:600px){
+
+    .top h2{
+        font-size:22px;
+    }
+
+    .card{
+        padding:25px 20px;
+    }
+
+    .row{
+        font-size:14px;
+    }
+
+    .left{
+        width:140px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top">
+        <img class="logo" src="logo.png">
+        <h2>QR Code Verification</h2>
+    </div>
+
+    <div class="card">
+
+        <div class="success">
+            Success
+        </div>
+
+        <div class="row">
+            <div class="left">Reference ID</div>
+            <div class="dots">:</div>
+            <div class="right">QRV-2026-558812</div>
+        </div>
+
+        <div class="row">
+            <div class="left">Customer Name</div>
+            <div class="dots">:</div>
+            <div class="right">MONIRA AKTER</div>
+        </div>
+
+        <div class="row">
+            <div class="left">Document Type</div>
+            <div class="dots">:</div>
+            <div class="right">Financial Verification</div>
+        </div>
+
+        <div class="row">
+            <div class="left">Verification Status</div>
+            <div class="dots">:</div>
+            <div class="right">Verified Successfully</div>
+        </div>
+
+        <div class="row">
+            <div class="left">Verification Period</div>
+            <div class="dots">:</div>
+            <div class="right">01 Mar 2025 to 05 May 2026</div>
+        </div>
+
+        <div class="row">
+            <div class="left">Issued Date</div>
+            <div class="dots">:</div>
+            <div class="right">07 May 2026</div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © 2026 - Verification System
+    </div>
+
+</div>
+
+</body>
+</html>
